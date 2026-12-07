@@ -1,6 +1,6 @@
 ### Hola, soy Elberfeld Pérez 👋
 
-**Desarrollador Full Stack y Móvil** · Puebla, México · 🟢 Disponible para nuevas oportunidades
+**Desarrollador Full Stack y Móvil** · Puebla, México
 
 Ingeniero en Tecnologías de la Información (BUAP) con **6 años** desarrollando apps web y móviles para iOS y Android. Hago todo el ciclo: el análisis, el backend y las bases de datos, la app móvil y su publicación en las tiendas. Cada función se prueba antes de liberarla.
 

@@ -77,14 +77,6 @@ Ingeniero en Tecnologías de la Información (BUAP) con **6 años** desarrolland
   <a href="https://unity.com" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/unity/unity-original.svg" alt="Unity" title="Unity" width="40" height="40"/></a>
 </p>
 
-<h3 align="left">📊 Estadísticas</h3>
-
-<p align="left"><img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=elber-code&theme=default" alt="Resumen del perfil" /></p>
-<p align="left">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=elber-code&theme=default" alt="Estadísticas" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=elber-code&theme=default" alt="Lenguajes más usados" />
-</p>
-<p align="left"><img src="https://streak-stats.demolab.com/?user=elber-code&locale=es" alt="Racha de contribuciones" /></p>
 
 ### 📱 Apps en las que he trabajado
 
